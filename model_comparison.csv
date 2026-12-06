@@ -1,0 +1,4 @@
+Model,Test Accuracy,Macro F1
+TF-IDF + Logistic Regression,0.6423,0.6384
+mBERT (bert-base-multilingual-cased),0.6152,0.6098
+XLM-R (xlm-roberta-base),0.6316,0.6294

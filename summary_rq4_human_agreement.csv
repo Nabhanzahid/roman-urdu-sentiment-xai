@@ -1,0 +1,7 @@
+Model,Method,Human_Jaccard_Overlap
+XLM-R,Integrated Gradients,0.2752
+XLM-R,LIME,0.3183
+XLM-R,SHAP,0.3273
+mBERT,Integrated Gradients,0.2786
+mBERT,LIME,0.3049
+mBERT,SHAP,0.3208

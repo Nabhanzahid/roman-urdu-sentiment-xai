@@ -1,0 +1,7 @@
+Model,Method,Comprehensiveness,Sufficiency,Stability_Spearman,Stability_TopK_Jaccard
+XLM-R,Integrated Gradients,0.1567,0.1752,0.5895,0.45
+XLM-R,LIME,0.2516,0.0751,0.7226,0.63
+XLM-R,SHAP,0.2469,0.0838,0.8599,0.7213
+mBERT,Integrated Gradients,0.1318,0.0922,0.8119,0.6075
+mBERT,LIME,0.202,0.0376,0.8088,0.6325
+mBERT,SHAP,0.1994,0.0018,0.9185,0.7925
