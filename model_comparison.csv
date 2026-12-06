@@ -1,4 +1,4 @@
-Dataset,Model,Test Accuracy,Macro F1
-Aimlab_RomanUrdu,TF-IDF + Logistic Regression,0.7762,0.7733
-Aimlab_RomanUrdu,mBERT,0.7829,0.7763
-Aimlab_RomanUrdu,XLM-R,0.7756,0.7716
+Model,Test Accuracy,Macro F1
+TF-IDF + Logistic Regression,0.6423,0.6384
+mBERT (bert-base-multilingual-cased),0.6152,0.6098
+XLM-R (xlm-roberta-base),0.6316,0.6294
